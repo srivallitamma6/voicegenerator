@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #010758, #490d61);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  color: #fff;
+}
+
+h1 {
+  font-size: 45px;
+  font-weight: 600;
+  margin-bottom: 40px;
+}
+
+h1 span {
+  
+  padding: 5px 15px;
+  border-radius: 10px;
+  color: #ff2963;
+}
+
+textarea {
+  width: 500px;
+  height: 200px;
+  background: #403d84;
+  color: #fff;
+  font-size: 16px;
+  border: none;
+  outline: none;
+  padding: 20px;
+  border-radius: 15px;
+  resize: none;
+  margin-bottom: 25px;
+}
+
+textarea::placeholder {
+  color: #bbb;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  width: 500px;
+  justify-content: space-between;
+}
+
+/* Dropdown */
+select {
+  flex: 1;
+  height: 50px;
+  padding: 0 20px;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  outline: none;
+  background: #2a265f;
+  color: #fff;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: linear-gradient(45deg, transparent 50%, #ff2963 50%),
+                    linear-gradient(135deg, #ff2963 50%, transparent 50%);
+  background-position: calc(100% - 20px) center, calc(100% - 15px) center;
+  background-size: 6px 6px, 6px 6px;
+  background-repeat: no-repeat;
+}
+
+select option {
+  background: #2a265f;
+  color: #fff;
+}
+
+/* Listen Button */
+.listen-btn {
+  background: #ff2963;
+  color: #fff;
+  font-size: 16px;
+  padding: 12px 25px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  transition: 0.3s ease;
+}
+
+.listen-btn:hover {
+  background: #ff4c7d;
+  transform: scale(1.05);
+}
+
+.play-icon {
+  width: 0;
+  height: 0;
+  border-left: 12px solid white;
+  border-top: 7px solid transparent;
+  border-bottom: 7px solid transparent;
+}
